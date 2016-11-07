@@ -31,4 +31,4 @@ _TO DO: ATTX Ontology Model and Data sets short description here_
 
 [Ontology/Data Model](https://github.com/ATTX-project/ATTX-project.github.io/wiki/Ontology)
 
-[Use Cases and Data sets](https://github.com/ATTX-project/ATTX-project.github.io/wiki/Use-Cases)
+[Data sets](https://github.com/ATTX-project/ATTX-project.github.io/wiki/Data-sets)
