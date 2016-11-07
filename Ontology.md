@@ -1,3 +1,18 @@
-# Ontology/Data Model
+# Ontology/Data Model - LODSTOCK
 
-![Ontology Use Cases Flow](https://rawgit.com/ATTX-project/ATTX-project.github.io/master/images/ontology_usecase.svg)
+![Figure 1. Ontology Use Cases Flow](https://rawgit.com/ATTX-project/ATTX-project.github.io/master/images/ontology_usecase.svg)
+Figure 1. Ontology Use Cases Flow
+
+Proposed ontologies:
+* https://www.w3.org/TR/prov-o/
+* https://www.w3.org/TR/vocab-org/
+* https://www.w3.org/TR/void/
+* http://www.opmw.org/model/OPMW/#
+* http://www.sparontologies.net/ontologies/pwo/source.html
+
+Other models for inspiration:
+* http://wf4ever.github.io/ro/
+* http://lov.okfn.org/dataset/lov/vocabs/kees
+* http://lov.okfn.org/dataset/lov/vocabs/prvt
+* http://www.sparontologies.net/ontologies/fabio/source.html
+* http://www.ontologydesignpatterns.org/ont/dul/DUL.owl
