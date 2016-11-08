@@ -16,7 +16,9 @@ Figure 1. ETL Data Workflow
 
 ***
 
-Some of the uses of the ETL workflow include: inferencing, updating Public APIs, Transformation, updating ElasticSearch via the Graph (GM - Graph Manager component).
+Some of the uses of the ETL workflow include: inferencing, updating Public APIs, Transformation, updating ElasticSearch via the Graph (GM - Graph Manager component). Graph Manager component also can provide input to the ETL components further enrinching the information contained in the platform.
+
+A draft overview on the platform components is provided in Figure 2.
 
 
 ![ETL Platform Component Workflow](https://rawgit.com/ATTX-project/ATTX-project.github.io/master/images/etl_componentworkflow.svg)
