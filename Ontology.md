@@ -1,5 +1,13 @@
 # Ontology/Data Model - LODSTOCK
 
+The ontology/data model has the purpose of describing how and when the data flows within the platform, types of transformations (and associated workflows), the provenance information (agent and ETL processes performed) and other meta data.
+
+A general use case is represented in Figure 1 where we can depict several parts:
+* ETL processes associated with the specific steps and workflows - see [ETL Workflow](https://github.com/ATTX-project/ATTX-project.github.io/wiki/ETL-Workflow) for more details
+* Provenance Data Graph - which depicts provenance information specific to each workflow, data set etc.
+* Working Data Graph - contains both inferred and explicit relationships between domain data
+* Dissemination Data Graph - Data Graph distributed via the APIs
+
 ![Figure 1. Ontology Use Cases Flow](https://rawgit.com/ATTX-project/ATTX-project.github.io/master/images/ontology_usecase.svg)
 
 Figure 1. Ontology Use Cases Flow
