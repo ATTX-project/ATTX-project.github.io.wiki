@@ -1,6 +1,7 @@
 # Ontology/Data Model - LODSTOCK
 
 ![Figure 1. Ontology Use Cases Flow](https://rawgit.com/ATTX-project/ATTX-project.github.io/master/images/ontology_usecase.svg)
+
 Figure 1. Ontology Use Cases Flow
 
 Proposed ontologies:
