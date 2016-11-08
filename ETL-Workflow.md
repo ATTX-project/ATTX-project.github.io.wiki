@@ -10,7 +10,7 @@ The ETL Workflow consists of three main components as depicted in Figure 1:
 
 Figure 1. ETL Data Workflow
 
-Other ETL components such as:
+Other ETL components could be added to the ETL stack with the purpose of ehancing the results. Examples include:
 * NER for extracting Places, Organization etc.
 * Data converters
 
