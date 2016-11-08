@@ -4,14 +4,16 @@
 
 Figure 1. Ontology Use Cases Flow
 
-Proposed ontologies:
+Reference ontologies:
 * https://www.w3.org/TR/prov-o/
 * https://www.w3.org/TR/vocab-org/
 * https://www.w3.org/TR/void/
 * http://www.opmw.org/model/OPMW/#
 * http://www.sparontologies.net/ontologies/pwo/source.html
+* https://www.w3.org/ns/formats/ - Class URI for specific file formats
+* http://purl.org/dc/terms/ - DC terms
 
-Other models for inspiration:
+Other models:
 * http://wf4ever.github.io/ro/
 * http://lov.okfn.org/dataset/lov/vocabs/kees
 * http://lov.okfn.org/dataset/lov/vocabs/prvt
