@@ -27,7 +27,7 @@ _TO DO: ATTX Architecture short description here_
 
 ### Data Model and Data sets
 
-The ontology/data model associated to this project has the main goal of describing the provenance information (agent and , ETL processes performed (and associated workflows) and other collected meta data.
+The ontology/data model associated to this project has the main goal of describing how and when the data flows within the platform, types of transformations (and associated workflows), the provenance information (agent and ETL processes performed) and other meta data.
 
 [Ontology/Data Model](https://github.com/ATTX-project/ATTX-project.github.io/wiki/Ontology)
 
