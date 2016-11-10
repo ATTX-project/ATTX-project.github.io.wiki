@@ -18,6 +18,7 @@ Reference ontologies:
 * https://www.w3.org/TR/void/
 * http://www.opmw.org/model/OPMW/#
 * http://www.sparontologies.net/ontologies/pwo/source.html
+* http://vcvcomputing.com/provone/provone.html
 * https://www.w3.org/ns/formats/ - Class URI for specific file formats
 * http://purl.org/dc/terms/ - DC terms
 
