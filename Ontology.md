@@ -22,6 +22,7 @@ Reference ontologies:
 * http://purl.org/dc/terms/ - DC terms
 
 Other models:
+* https://www.usenix.org/conference/tapp13/technical-sessions/presentation/missier (D-PROV)
 * http://wf4ever.github.io/ro/
 * http://lov.okfn.org/dataset/lov/vocabs/kees
 * http://lov.okfn.org/dataset/lov/vocabs/prvt
