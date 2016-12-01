@@ -24,3 +24,7 @@ A draft overview on the platform components is provided in Figure 2.
 ![ETL Platform Component Workflow](https://rawgit.com/ATTX-project/ATTX-project.github.io/master/images/etl_componentworkflow.svg)
 
 Figure 2. ETL Platform Component Workflow
+
+#### References 
+
+* https://github.com/pawl/awesome-etl#python
